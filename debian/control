@@ -1,0 +1,16 @@
+Source: php-jean85-pretty-package-versions
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends: debhelper-compat (= 13), jq
+Standards-Version: 4.6.2
+Homepage: https://github.com/Jean85/pretty-package-versions
+Vcs-Git: https://github.com/Vitexus/php-jean85-pretty-package-versions.git
+Rules-Requires-Root: no
+
+Package: php-jean85-pretty-package-versions
+Architecture: all
+Depends: ${misc:Depends}, php-cli | php, composer
+Description: Provides pretty version strings for Composer packages
+ A small wrapper around Composer's runtime API to get pretty
+ version strings for installed packages.
